@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* React Flow canvas */
+.react-flow {
+	background-color: #09090b !important;
+}
+
+.react-flow__minimap {
+	background-color: #18181b !important;
+	border: 1px solid #27272a;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.react-flow__controls {
+	border: 1px solid #27272a;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.react-flow__controls button {
+	background-color: #18181b;
+	border-color: #27272a;
+	color: #a1a1aa;
+	fill: #a1a1aa;
+}
+
+.react-flow__controls button:hover {
+	background-color: #27272a;
+}
+
+/* Handles */
+.react-flow__handle {
+	width: 10px !important;
+	height: 10px !important;
+	background-color: #3f3f46 !important;
+	border: 2px solid #52525b !important;
+	transition: all 0.15s ease;
+}
+
+.react-flow__handle:hover {
+	background-color: #a1a1aa !important;
+	border-color: #d4d4d8 !important;
+	transform: scale(1.3);
+}
+
+/* Edges */
+.react-flow__edge-path {
+	stroke: #52525b !important;
+	stroke-width: 2;
+}
+
+.react-flow__connection-line {
+	stroke: #a1a1aa !important;
+	stroke-width: 2;
+}
+
+/* Selected node ring */
+.react-flow__node.selected > div {
+	border-color: #71717a !important;
+	box-shadow: 0 0 0 1px #52525b;
+}
